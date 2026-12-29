@@ -1,64 +1,86 @@
 # 👨‍💻 Carlos Eduardo Hilário Ferreira
 
-**Analista de Segurança da Informação** | Infraestrutura, Observabilidade e Read Team Jr
+### DevSecOps • DevOps • SecOps • Cloud & Infra Security
 
-Atuo na **Prefeitura de Paraíba do Sul** com foco em cibersegurança e segurança de rede, sendo responsável pela infraestrutura, segmentação de rede, firewalls e monitoramento de segurança do ambiente. Atualmente estou me especializando em **Red Team e Pentest**, com foco na certificação **CRTA (Certified Red Team Analyst)**.
+Sou **Analista de Segurança na Prefeitura de Paraíba do Sul**, responsável pela infraestrutura e pela segurança da rede do ambiente — redes, firewalls, segmentação, VPNs, Active Directory e virtualização. Venho direcionando essa experiência de operação para **DevSecOps, DevOps e Cloud Security**, levando automação e segurança para dentro do ciclo de desenvolvimento.
+
+![DevSecOps](https://img.shields.io/badge/DevSecOps-0A0A0A?style=flat&logo=github-actions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Wazuh](https://img.shields.io/badge/SIEM-Wazuh-1A4C8B?style=flat)
+![pfSense](https://img.shields.io/badge/pfSense-212121?style=flat&logo=pfsense&logoColor=white)
 
 ---
 
 ## 🛡️ Sobre mim
 
-Sou profissional de Infraestrutura, Redes e Segurança da Informação, com experiência prática na administração e manutenção de ambientes de TI. Atuo com redes, firewalls, VPNs, VLANs, Linux, virtualização com Proxmox e monitoramento de infraestrutura e segurança.
-Tenho experiência com ferramentas como pfSense, MikroTik, Wazuh, Graylog, Zabbix e Grafana, realizando monitoramento, análise de eventos e logs, identificação de vulnerabilidades, hardening, resposta a incidentes e implementação de controles de segurança. Também possuo conhecimentos em SIEM, Network Security, Pentest e Red Team.
-Meu perfil é voltado para troubleshooting, investigação de problemas e melhoria contínua da segurança, disponibilidade e observabilidade dos ambientes de TI. Busco evoluir profissionalmente nas áreas de infraestrutura, redes, cloud e cybersecurity, com foco em segurança de redes e ambientes corporativos.
+Minha base é **operar infraestrutura e redes de verdade** — e é isso que trago para o DevSecOps: pipelines com segurança embutida (SAST, DAST, SCA, SBOM), proteção de *supply-chain* (assinatura e proveniência de imagens), Infraestrutura como Código e detecção em runtime.
+
+Por conhecer também o lado ofensivo (Active Directory, pentest), construo defesas que sabem o que estão defendendo.
 
 ---
 
-## 🎯 Áreas de atuação
+## 🎯 Áreas de foco
 
-- 🔐 **Segurança de rede** — segmentação, VLANs, políticas de acesso e controle
-- 🧱 **Firewalls** — MikroTik e pfSense (regras, NAT, VPNs, failover)
-- 📡 **Observabilidade** — monitoramento de tráfego, logs e indicadores de segurança
-- 📊 **SIEM** — correlação de eventos, alertas e resposta a incidentes
-- 🥷 **Red Team / Pentest** — em evolução constante (CRTA em andamento)
+- 🔐 **DevSecOps** — segurança *shift-left* no CI/CD: SAST, DAST, SCA, SBOM, scan de IaC/segredos, assinatura de imagem
+- ⚙️ **DevOps** — Docker, CI/CD (GitHub Actions), automação e deploy reprodutível
+- 🧭 **SecOps** — SIEM/detecção (Wazuh), hardening, análise de logs e resposta a incidentes
+- ☁️ **Cloud & Infra Security** — redes, firewall, segmentação, VPN, AD e virtualização (cloud em evolução)
+
+---
+
+## 🚀 Projeto em destaque — [Forja Streaming](https://github.com/Dudu-Hilario-F/Forja-Streaming)
+
+Plataforma self-hosted construída como **portfólio DevSecOps de ponta a ponta** — segurança desde o primeiro commit:
+
+- **Pipeline seguro:** CodeQL (SAST) · Grype + Dependabot (SCA) · Syft (SBOM) · Trivy (IaC/segredos)
+- **Supply-chain:** actions fixadas por SHA, *least privilege*, job de scan isolado, **assinatura Cosign keyless (OIDC/Sigstore)**
+- **Engenharia de decisão:** Threat Model (STRIDE), ADRs, checklist OWASP ASVS e relatórios de pentest
+- **Stack:** Node.js/Fastify · Next.js · Caddy · Docker · `main` protegida com PR + checks + commits assinados
 
 ---
 
 ## 🧰 Stack & Ferramentas
 
-| Categoria | Ferramentas / Tecnologias |
+| Categoria | Tecnologias |
 |---|---|
-| Firewall / Roteamento | MikroTik (RouterOS), pfSense e OpenSense|
-| Segmentação de rede | VLANs, ACLs, políticas de zona |
-| SIEM / Logs | [Wazuh / Splunk / ELK / Graylog] |
-| IDS/IPS | Suricata, Snort |
-| Monitoramento | Zabbix, Grafana, Prometheus, The Dude |
-| Red Team | Kali Linux, Metasploit, Nmap, Mimikatz, C2 frameworks |
-| Scripts / Automação | Python, Bash, PowerShell | Ansible
-| Virtualização | Proxmox |
-| Cloud | AWS
+| CI/CD & Containers | GitHub Actions, Docker, Docker Compose |
+| AppSec no pipeline | CodeQL (SAST), OWASP ZAP (DAST), Grype/Trivy, Syft (SBOM), Cosign |
+| SIEM / Detecção | Wazuh, Graylog, análise de logs |
+| Redes & Firewall | MikroTik (RouterOS), pfSense/OPNsense, VLANs, VPNs, segmentação |
+| Observabilidade | Zabbix, Grafana, Prometheus |
+| Virtualização & Dir. | Proxmox, Active Directory (Samba AD DC) |
+| Automação & Scripts | Bash, Python, PowerShell, Ansible |
+| Cloud & IaC | AWS · Terraform *(em estudo)* |
 
 ---
 
-## 📜 Certificações
+## 📜 Certificações & Formação
 
-- 🎓 **CRTA — Certified Red Team Analyst** *(em andamento)*
-- 🎓 **AWS -- AWS Certified Solutions Architect - Associate** *(em andamento)*
+- ✅ **CLLMSE — Certified LLM Security Expert** (RedTeam Leaders)
+- ✅ **BTF — Certified Blue Team Fundamentals** (CyberWarfare Labs)
+- ✅ **FortiGate 7.6 Operator** (Fortinet / nível NSE3)
+- 🔄 **CRTA — Certified Red Team Analyst** *(em andamento)*
+- 🔄 **AWS Certified Solutions Architect – Associate** *(em andamento)*
+- 🎓 **Tecnólogo em Banco de Dados** *(em andamento)*
+
+---
+
+## 📈 Aprendendo agora
+
+`Terraform` · `AWS` · `Kubernetes` — fechando o ciclo DevSecOps do commit à nuvem.
 
 ---
 
 ## ⚠️ Nota de segurança
 
-Por questões éticas e de segurança, **não publico** detalhes sensíveis da infraestrutura da Prefeitura de Paraíba do Sul, como topologias internas, regras de firewall, IPs ou configurações reais. Todo conteúdo técnico compartilhado aqui é genérico ou baseado em laboratórios próprios.
+Por questões éticas, **não publico** detalhes sensíveis da infraestrutura em que atuo (topologias, regras de firewall, IPs ou configurações reais). Todo conteúdo técnico aqui é genérico ou baseado em laboratórios próprios.
 
 ---
 
 ## 📫 Contato
 
-- 💼 LinkedIn: [www.linkedin.com/in/carlos-eduardo-921708280]
-- 🐙 GitHub: [https://github.com/Dudu-Hilario-F]
-- ✉️ E-mail: [carloseduardohhferreira@gmail.com]
-
----
-
-*"Conheça a defesa para atacar. Conheça o ataque para defender."*
+- 💼 **LinkedIn:** [carlos-eduardo-921708280](https://www.linkedin.com/in/carlos-eduardo-921708280)
+- 🐙 **GitHub:** [Dudu-Hilario-F](https://github.com/Dudu-Hilario-F)
+- ✉️ **E-mail:** carloseduardohhferreira@gmail.com
