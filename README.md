@@ -61,6 +61,7 @@ Plataforma self-hosted construída como **portfólio DevSecOps de ponta a ponta*
 - ✅ **CLLMSE — Certified LLM Security Expert** (RedTeam Leaders)
 - ✅ **BTF — Certified Blue Team Fundamentals** (CyberWarfare Labs)
 - ✅ **FortiGate 7.6 Operator** (Fortinet / nível NSE3)
+- 🐧 **LFS101 — Introduction to Linux** (The Linux Foundation) — [badge](https://www.credly.com/badges/d8d2ef3d-dcb0-484f-8d76-12beda82217c/public_url)
 - 🔄 **CRTA — Certified Red Team Analyst** *(em andamento)*
 - 🔄 **AWS Certified Solutions Architect – Associate** *(em andamento)*
 - 🎓 **Tecnólogo em Banco de Dados** *(em andamento)*
