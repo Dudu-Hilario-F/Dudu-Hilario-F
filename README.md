@@ -98,6 +98,6 @@ Por questões éticas, **não publico** detalhes sensíveis dos ambientes em que
 
 ## 📫 Contato
 
-- 💼 **LinkedIn:** [carlos-eduardo-921708280](https://www.linkedin.com/in/carlos-eduardo-921708280)
+- 💼 **LinkedIn:** [Carlos Eduardo Hilário Ferreira](https://www.linkedin.com/in/carlos-eduardo-hil%C3%A1rio-ferreira-921708280/)
 - 🐙 **GitHub:** [Dudu-Hilario-F](https://github.com/Dudu-Hilario-F)
 - ✉️ **E-mail:** carloseduardohhferreira@gmail.com
